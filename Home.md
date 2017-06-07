@@ -34,3 +34,4 @@ Linking all the `LINK` related links
   * Link types section: https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Future.html#z41
   > We should formalize these, and then people actually could implement them.
     * suggests renaming to anchor's `TYPE` to `RELATIONSHIP`
+  * Link types registery: https://www.w3.org/History/19921103-hypertext/hypertext/WWW/DesignIssues/LinkTypes.html
