@@ -55,30 +55,36 @@ Linking all the `LINK` related links
 * `rel` and `rev` for anchors: https://www.w3.org/MarkUp/html3/anchors.html
 
 ### HTML 3.2 circa 1997
+* `link` element definition: https://www.w3.org/TR/REC-html32.html#link
+  * includes preset list
 * `link` element DTD level definition comment in https://www.w3.org/TR/REC-html32.html
-> <!--================== The LINK Element ==================================-->
->
-> <!ENTITY % Types "CDATA"
->        -- See Internet Draft: draft-ietf-html-relrev-00.txt
->           LINK has been part of HTML since the early days
->           although few browsers as yet take advantage of it.
->
->           Relationship values can be used in principle:
->
->                a) for document specific toolbars/menus when used
->                   with the LINK element in the document head:
->                b) to link to a separate style sheet
->                c) to make a link to a script
->                d) by stylesheets to control how collections of
->                   html nodes are rendered into printed documents
->                e) to make a link to a printable version of this document
->                   e.g. a postscript or pdf version
->-->
->
-><!ELEMENT LINK - O EMPTY>
-><!ATTLIST LINK
->        href    %URL    #IMPLIED    -- URL for linked resource --
->        rel     %Types  #IMPLIED    -- forward link types --
->        rev     %Types  #IMPLIED    -- reverse link types --
->        title   CDATA   #IMPLIED    -- advisory title string --
->        >
+```dtd
+<!--================== The LINK Element ==================================-->
+
+<!ENTITY % Types "CDATA"
+        -- See Internet Draft: draft-ietf-html-relrev-00.txt
+           LINK has been part of HTML since the early days
+           although few browsers as yet take advantage of it.
+
+           Relationship values can be used in principle:
+
+                a) for document specific toolbars/menus when used
+                   with the LINK element in the document head:
+                b) to link to a separate style sheet
+                c) to make a link to a script
+                d) by stylesheets to control how collections of
+                   html nodes are rendered into printed documents
+                e) to make a link to a printable version of this document
+                   e.g. a postscript or pdf version
+-->
+
+<!ELEMENT LINK - O EMPTY>
+<!ATTLIST LINK
+        href    %URL    #IMPLIED    -- URL for linked resource --
+        rel     %Types  #IMPLIED    -- forward link types --
+        rev     %Types  #IMPLIED    -- reverse link types --
+        title   CDATA   #IMPLIED    -- advisory title string --
+        >
+```
+* IETF draft mentioned above: https://tools.ietf.org/html/draft-ietf-html-relrev-00
+  * includes some `link`/`a` attribute proposals
