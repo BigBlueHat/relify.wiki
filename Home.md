@@ -25,13 +25,15 @@ Linking all the `LINK` related links
 
 ### W3 content circa 1992
 
-* HTML Tags definition: Anchors `TYPE` attribute equivalent (at that point) to the future `rel` attribute:
-  * https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Tags.html#4
-  > An attribute TYPE may give the relationship described by the hyertext link. The type is expressed by a string for extensibility. Strings for types with particular semantics will be registered by the W3 team. The default relationship if none other is given is void.
-* Future direction content:
-  * `Link` element: https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Future.html#z41
-  > useful in conjunction with interesting link types such as related-index, related-glossary, parent, author, print-with, copy-with, etc.
-  * Link types section: https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Future.html#z41
-  > We should formalize these, and then people actually could implement them.
-    * suggests renaming to anchor's `TYPE` to `RELATIONSHIP`
-  * Link types registery: https://www.w3.org/History/19921103-hypertext/hypertext/WWW/DesignIssues/LinkTypes.html
+#### HTML Tags definition: Anchors `TYPE` attribute equivalent (at that point) to the future `rel` attribute:
+* https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Tags.html#4
+> An attribute TYPE may give the relationship described by the hyertext link. The type is expressed by a string for extensibility. Strings for types with particular semantics will be registered by the W3 team. The default relationship if none other is given is void.
+
+#### Future direction content:
+* `Link` element: https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Future.html#z41
+> useful in conjunction with interesting link types such as related-index, related-glossary, parent, author, print-with, copy-with, etc.
+* Link types section: https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Future.html#z41
+> We should formalize these, and then people actually could implement them.
+  * suggests renaming to anchor's `TYPE` to `RELATIONSHIP`
+* Link types registry (sort of): https://www.w3.org/History/19921103-hypertext/hypertext/WWW/DesignIssues/LinkTypes.html
+  * mostly describes the possibilities of them rather than tightly defining a limited set of string values
