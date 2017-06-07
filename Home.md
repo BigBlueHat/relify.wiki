@@ -39,5 +39,6 @@ Linking all the `LINK` related links
   * mostly describes the possibilities of them rather than tightly defining a limited set of string values
 
 ### HTML+ circa 1993
+* `rel` and `rev` for anchors: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_14.html
 * Link element definition including `rel` name change and initial registry: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_54.html
 * Dealing with Large Documents: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_55.html
