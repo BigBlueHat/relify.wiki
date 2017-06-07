@@ -1,5 +1,7 @@
 Linking all the `LINK` related links
 
+## HTTP
+
 ### TimBL's content circa 1991
 * `Link:` header description:
   * https://www.w3.org/MarkUp/1995-archive/Elements/LINK.html
@@ -18,3 +20,5 @@ Linking all the `LINK` related links
   * no link relationship registry mentioned
 * `LINK` method: https://tools.ietf.org/html/rfc2068#section-19.6.1.2
 * `UNLINK` method: https://tools.ietf.org/html/rfc2068#section-19.6.1.3
+
+## HTML
