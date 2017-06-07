@@ -43,8 +43,12 @@ Linking all the `LINK` related links
 * Link element definition including `rel` name change and initial registry: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_54.html
 * Dealing with Large Documents: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_55.html
 
-### HTML 3.0 circa 1995
-* `link` tag definition including `rel`/`rev` and an initial registry: https://www.w3.org/MarkUp/html3/dochead.html
+### HTML 2.0 RFC1866 circa 1995
+* `link` element definition https://www.w3.org/MarkUp/html-spec/html-spec_5.html#SEC5.2.4
+  * header link uses `rel="TOC"` to point back to Table of Contents position for that header
+
+### HTML 3.0 first draft circa 1995
+* `link` element definition including `rel`/`rev` and an initial registry: https://www.w3.org/MarkUp/html3/dochead.html
   * mentions how browser UI is effected by their use
   * includes examples of stylesheet as well as "HTML import"-style use
 * `rel` and `rev` for anchors: https://www.w3.org/MarkUp/html3/anchors.html
