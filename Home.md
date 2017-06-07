@@ -37,3 +37,7 @@ Linking all the `LINK` related links
   * suggests renaming to anchor's `TYPE` to `RELATIONSHIP`
 * Link types registry (sort of): https://www.w3.org/History/19921103-hypertext/hypertext/WWW/DesignIssues/LinkTypes.html
   * mostly describes the possibilities of them rather than tightly defining a limited set of string values
+
+### HTML+ circa 1993
+* Link element definition including `rel` name change and initial registry: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_54.html
+* Dealing with Large Documents: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_55.html
