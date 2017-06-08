@@ -123,3 +123,5 @@ REGISTRATION AUTHORITY
     * [RFC4946](https://tools.ietf.org/html/rfc4946) - Atom License Extension
     * [RFC4287](https://tools.ietf.org/html/rfc4287) - The Atom Syndication Format
     * [RFC4685](https://tools.ietf.org/html/rfc4685) - Atom Threading Extensions
+* the registry: http://www.iana.org/assignments/relation
+  * individual registered link relationships are reference-able via sub-paths: `http://www.iana.org/assignments/relation/self`
