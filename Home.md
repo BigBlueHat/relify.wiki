@@ -21,6 +21,28 @@ Linking all the `LINK` related links
 * `LINK` method: https://tools.ietf.org/html/rfc2068#section-19.6.1.2
 * `UNLINK` method: https://tools.ietf.org/html/rfc2068#section-19.6.1.3
 
+### RFC5988 Web Linking circa October 2010
+* https://tools.ietf.org/html/rfc5988
+* defines the `Link` header as...
+  > semantically equivalent to the <LINK> element in HTML, as well as the atom:link feed-level element in Atom [RFC4287](https://tools.ietf.org/html/rfc4287).
+* includes `rel` and `rev` parameters
+  * values can be...
+    >   reg-rel-type   = LOALPHA *( LOALPHA | DIGIT | "." | "-" )
+    >   ext-rel-type   = URI
+* setups up IANA registry and registration process https://tools.ietf.org/html/rfc5988#section-6
+  * initially populated with link relationships from:
+    * [W3C.REC-html401-19991224](https://tools.ietf.org/html/rfc5988#ref-W3C.REC-html401-19991224)
+    * [RFC5005](https://tools.ietf.org/html/rfc5005) -  Feed Paging and Archiving for Atom
+    * [powder-dr](http://www.w3.org/TR/powder-dr/#assoc-linking)
+    * [RFC5023](https://tools.ietf.org/html/rfc5023) - AtomPub
+    * `pubsubhubbub` (link 404's); now in progress [TR/websub](https://www.w3.org/TR/websub/)
+    * [RFC5829](https://tools.ietf.org/html/rfc5829) - Link Relation Types for Simple Version Navigation between Web Resources
+    * [RFC4946](https://tools.ietf.org/html/rfc4946) - Atom License Extension
+    * [RFC4287](https://tools.ietf.org/html/rfc4287) - The Atom Syndication Format
+    * [RFC4685](https://tools.ietf.org/html/rfc4685) - Atom Threading Extensions
+* the registry: http://www.iana.org/assignments/relation
+  * individual registered link relationships are reference-able via sub-paths: `http://www.iana.org/assignments/relation/self`
+
 ## HTML
 
 ### W3C content circa 1992
@@ -103,25 +125,3 @@ REGISTRATION AUTHORITY
 ```
 * IETF draft mentioned above: https://tools.ietf.org/html/draft-ietf-html-relrev-00
   * includes some `link`/`a` attribute proposals
-
-#### RFC5988 Web Linking circa October 2010
-* https://tools.ietf.org/html/rfc5988
-* defines the `Link` header as...
-  > semantically equivalent to the <LINK> element in HTML, as well as the atom:link feed-level element in Atom [RFC4287](https://tools.ietf.org/html/rfc4287).
-* includes `rel` and `rev` parameters
-  * values can be...
-    >   reg-rel-type   = LOALPHA *( LOALPHA | DIGIT | "." | "-" )
-    >   ext-rel-type   = URI
-* setups up IANA registry and registration process https://tools.ietf.org/html/rfc5988#section-6
-  * initially populated with link relationships from:
-    * [W3C.REC-html401-19991224](https://tools.ietf.org/html/rfc5988#ref-W3C.REC-html401-19991224)
-    * [RFC5005](https://tools.ietf.org/html/rfc5005) -  Feed Paging and Archiving for Atom
-    * [powder-dr](http://www.w3.org/TR/powder-dr/#assoc-linking)
-    * [RFC5023](https://tools.ietf.org/html/rfc5023) - AtomPub
-    * `pubsubhubbub` (link 404's); now in progress [TR/websub](https://www.w3.org/TR/websub/)
-    * [RFC5829](https://tools.ietf.org/html/rfc5829) - Link Relation Types for Simple Version Navigation between Web Resources
-    * [RFC4946](https://tools.ietf.org/html/rfc4946) - Atom License Extension
-    * [RFC4287](https://tools.ietf.org/html/rfc4287) - The Atom Syndication Format
-    * [RFC4685](https://tools.ietf.org/html/rfc4685) - Atom Threading Extensions
-* the registry: http://www.iana.org/assignments/relation
-  * individual registered link relationships are reference-able via sub-paths: `http://www.iana.org/assignments/relation/self`
