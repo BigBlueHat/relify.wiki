@@ -159,3 +159,11 @@ REGISTRATION AUTHORITY
   * adds `external`, [`noopener`](https://w3c.github.io/html/links.html#attr-valuedef-link-type-noopener)
   * brings back `prefetch`
 * continues to reference Microformats Wiki as registry
+
+# Other Formats
+
+## Hypermedia Application Language (HAL)
+* Link relations: https://tools.ietf.org/html/draft-kelly-json-hal-08#section-8.2
+  * defines a CURIE look-up system similar to RDFa's
+  * references the [CURIE Syntax 1.0 Note at the W3C](https://www.w3.org/TR/2010/NOTE-curie-20101216/)
+  * references IANA as default source
