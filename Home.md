@@ -128,6 +128,8 @@ REGISTRATION AUTHORITY
   * includes some `link`/`a` attribute proposals
 
 ### HTML5 circa October 28, 2014
+* `rev` removed from `link`/`a`: https://www.w3.org/TR/html5-diff/#obsolete-attributes
+  * returns in HTML5.1
 * Link types in HTML5: https://www.w3.org/TR/html5/links.html#linkTypes
 * introduces the use of the Microformats wiki for extension: https://www.w3.org/TR/html5/links.html#concept-rel-extensions
 
@@ -142,7 +144,9 @@ REGISTRATION AUTHORITY
 
 
 ### HTML5.1 circa November 2016
-* sticks with same static list of types (re:HTML5)
+* brings back `rev` for RDFa compatibility https://www.w3.org/TR/2016/REC-html51-20161101/changes.html#features-added
+* sticks with nearly the same static list of types (re:HTML5)
+  * drops `prefetch`
 * continues to reference Microformats Wiki as registry
 * [Link types in HTML5.1 Recommendation](https://www.w3.org/TR/html51/links.html#sec-link-types)
 
