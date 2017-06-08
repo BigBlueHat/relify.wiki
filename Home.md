@@ -62,6 +62,7 @@ Linking all the `LINK` related links
 
 ### HTML 1.1 circa June 1993
 * `rel` and `rev` for anchors and link elements: https://tools.ietf.org/html/draft-ietf-iiir-html-00
+  * ..."comma-separated value list"...
 * proposes IANA as the registration authority
 ```
 REGISTRATION AUTHORITY
