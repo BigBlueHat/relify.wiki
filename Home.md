@@ -23,7 +23,7 @@ Linking all the `LINK` related links
 
 ## HTML
 
-### W3 content circa 1992
+### W3C content circa 1992
 
 #### HTML Tags definition: Anchors `TYPE` attribute equivalent (at that point) to the future `rel` attribute:
 * https://www.w3.org/History/19921103-hypertext/hypertext/WWW/MarkUp/Tags.html#4
@@ -38,7 +38,22 @@ Linking all the `LINK` related links
 * Link types registry (sort of): https://www.w3.org/History/19921103-hypertext/hypertext/WWW/DesignIssues/LinkTypes.html
   * mostly describes the possibilities of them rather than tightly defining a limited set of string values
 
-### HTML+ circa 1993
+### HTML 1.1 circa June 1993
+* `rel` and `rev` for anchors and link elements: https://tools.ietf.org/html/draft-ietf-iiir-html-00
+* proposes IANA as the registration authority
+```
+REGISTRATION AUTHORITY
+
+   The HTTP Registration Authority is responsible for maintaining
+   lists of:
+
+      Relationship names for link and anchor elements
+
+   It is proposed that the Internet Assigned Numbers Authority or
+   their successors take this role.
+```
+
+### HTML+ circa November 8, 1993
 * `rel` and `rev` for anchors: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_14.html
 * Link element definition including `rel` name change and initial registry: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_54.html
 * Dealing with Large Documents: https://www.w3.org/MarkUp/HTMLPlus/htmlplus_55.html
