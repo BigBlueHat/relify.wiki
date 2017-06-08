@@ -127,6 +127,10 @@ REGISTRATION AUTHORITY
 * IETF draft mentioned above: https://tools.ietf.org/html/draft-ietf-html-relrev-00
   * includes some `link`/`a` attribute proposals
 
+### HTML4 circa 1999
+* "Other link types" https://www.w3.org/TR/html4/struct/links.html#idx-link-2
+* Link types: https://www.w3.org/TR/html4/types.html#type-links
+
 ### HTML5 circa October 28, 2014
 * `rev` removed from `link`/`a`: https://www.w3.org/TR/html5-diff/#obsolete-attributes
   * returns in HTML5.1
@@ -140,17 +144,18 @@ REGISTRATION AUTHORITY
 * both use CURIE Datatype https://www.w3.org/TR/rdfa-core/#h-s_datatypes
 * a `term` (non-CURIE or IRI) string is resolvable via the [default vocabulary](https://www.w3.org/TR/rdfa-core/#T-default-vocabulary), [local term mappings](https://www.w3.org/TR/rdfa-core/#T-term-mappings), or MUST be ignored
   * [RDFa Core Initial Context](https://www.w3.org/2011/rdfa-context/rdfa-1.1) includes `license` and mentions the IANA registry...and links to the [`license` definition in XHTML](https://www.w3.org/1999/xhtml/vocab#license)
-  * [XHTML Vocabular](https://www.w3.org/1999/xhtml/vocab#XHTMLMetaInformationModule) defines several more
-
+  * [XHTML Vocabulary](https://www.w3.org/1999/xhtml/vocab#XHTMLMetaInformationModule) defines several more
 
 ### HTML5.1 circa November 2016
+* [Link types in HTML5.1 Recommendation](https://www.w3.org/TR/html51/links.html#sec-link-types)
 * brings back `rev` for RDFa compatibility https://www.w3.org/TR/2016/REC-html51-20161101/changes.html#features-added
 * sticks with nearly the same static list of types (re:HTML5)
   * drops `prefetch`
 * continues to reference Microformats Wiki as registry
-* [Link types in HTML5.1 Recommendation](https://www.w3.org/TR/html51/links.html#sec-link-types)
 
 ### HTML5.2 Editor's Draft circa May 3 2017
-* sticks with same static list of types (re:HTML5 & HTML5.1)
-* continues to reference Microformats Wiki as registry
 * [Link types in HTML5.2 Editors Draft](https://w3c.github.io/html/links.html#sec-link-types)
+* sticks with nearly the same static list of types (re:HTML5.1)
+  * adds `external`, [`noopener`](https://w3c.github.io/html/links.html#attr-valuedef-link-type-noopener)
+  * brings back `prefetch`
+* continues to reference Microformats Wiki as registry
