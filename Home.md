@@ -126,3 +126,12 @@ REGISTRATION AUTHORITY
 ```
 * IETF draft mentioned above: https://tools.ietf.org/html/draft-ietf-html-relrev-00
   * includes some `link`/`a` attribute proposals
+
+### RDFa Core 1.1 circa March 17, 2015
+>  in (X)HTML there is no clear way to add new @rel values; RDFa sets out to explicitly solve this problem, and does so by allowing IRIs as values. It also introduces the concepts of terms and 'compact URI expressions' — referred to as CURIEs in this document — which allow a full IRI value to be expressed succinctly.
+* `rel` https://www.w3.org/TR/rdfa-core/#A-rel
+* `rev` https://www.w3.org/TR/rdfa-core/#A-rev
+* both use CURIE Datatype https://www.w3.org/TR/rdfa-core/#h-s_datatypes
+* a `term` (non-CURIE or IRI) string is resolvable via the [default vocabulary](https://www.w3.org/TR/rdfa-core/#T-default-vocabulary), [local term mappings](https://www.w3.org/TR/rdfa-core/#T-term-mappings), or MUST be ignored
+  * [RDFa Core Initial Context](https://www.w3.org/2011/rdfa-context/rdfa-1.1) includes `license` and mentions the IANA registry...and links to the [`license` definition in XHTML](https://www.w3.org/1999/xhtml/vocab#license)
+  * [XHTML Vocabular](https://www.w3.org/1999/xhtml/vocab#XHTMLMetaInformationModule) defines several more
