@@ -1,7 +1,12 @@
 Specs:
 * [HTML 1.1](https://tools.ietf.org/html/draft-ietf-iiir-html-00)
-  * [HTML-WG Mails](https://listserv.heanet.ie/cgi-bin/wa?A0=HTML-WG)
+* [Describing and Linking Web Resources](https://www.w3.org/Architecture/NOTE-link.html)
+
+Discussions:
+* [HTML-WG Mails](https://listserv.heanet.ie/cgi-bin/wa?A0=HTML-WG)
+* [IANA Registry List](https://www.ietf.org/mailman/listinfo/link-relations)
 
 Documents of Note:
 * [The Lost Tags of HTML](http://www.the-pope.com/lostHTML.htm)
 * [HTML Version History](https://en.wikipedia.org/wiki/HTML#HTML_versions_timeline)
+* [Link Relationships](http://amundsen.com/media-types/linkrelations/)
