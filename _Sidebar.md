@@ -1,6 +1,8 @@
 Specs:
 * [HTML 1.1](https://tools.ietf.org/html/draft-ietf-iiir-html-00)
 * [Describing and Linking Web Resources](https://www.w3.org/Architecture/NOTE-link.html)
+* [XHTML Vocab](https://www.w3.org/1999/xhtml/vocab)
+* [RDFa initial context](https://www.w3.org/2011/rdfa-context/rdfa-1.1)
 
 Discussions:
 * [HTML-WG Mails](https://listserv.heanet.ie/cgi-bin/wa?A0=HTML-WG)
